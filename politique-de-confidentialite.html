@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Luciole · Politique de confidentialité</title>
+<meta name="claude:search" content="Politique de confidentialité du jeu mobile Luciole : quelles données restent sur le téléphone, ce que collectent la régie publicitaire et le service d'achats intégrés, les droits des joueurs au titre du RGPD et comment retirer son consentement. Page de texte sombre, sobre, lisible sur téléphone.">
+<link rel="icon" href="icone.png">
+<link href="fonts.css" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#14091f;--ink:#f6eefc;--dim:#b9a6c9;--lime:#dcff6a;--rose:#ff7eb0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Outfit,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+main{max-width:720px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 76px) 20px calc(env(safe-area-inset-bottom) + 48px)}
+html.app main{padding-top:16px}
+#back{position:fixed;top:calc(env(safe-area-inset-top) + 14px);left:14px;z-index:5;width:44px;height:44px;border-radius:22px;border:1px solid rgba(255,255,255,.18);background:rgba(20,9,31,.75);color:var(--ink);cursor:pointer;display:grid;place-items:center;padding:0;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+#back svg{width:22px;height:22px}
+#back:focus-visible{outline:3px solid #fff;outline-offset:3px}
+html.app #back{display:none}
+h1{font:400 40px/1.08 "DM Serif Display",Georgia,serif;margin:0 0 8px}
+h1 i{color:var(--lime)}
+h2{font:400 26px/1.15 "DM Serif Display",Georgia,serif;margin:36px 0 8px}
+p,li{color:#e7dcf0}
+.meta{color:var(--dim);font-size:15px}
+.short{background:rgba(255,255,255,.05);border-left:3px solid var(--lime);border-radius:12px;padding:14px 18px;margin:24px 0}
+.short ul{margin:6px 0 0;padding-left:20px}
+a{color:var(--lime)}
+.blank{color:var(--rose);font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0}
+th,td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid rgba(255,255,255,.12)}
+th{color:var(--dim);font-weight:600}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid rgba(255,255,255,.12)}.stack td{display:block;border:0;padding:3px 0}.stack td::before{content:attr(data-l);display:block;color:var(--dim);font-size:13px}}
+</style>
+</head>
+<body>
+<button id="back" aria-label="Retour"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<script>
+/* Dans le jeu, la page s'affiche sous le bouton retour du jeu : on masque le sien.
+   Ouverte seule, son bouton revient à la page précédente, ou au jeu. */
+(function(){var inApp=/[?&]app=1/.test(location.search);if(inApp)document.documentElement.className='app';
+  document.getElementById('back').addEventListener('click',function(){
+    if(inApp&&window.parent!==window){window.parent.postMessage('luciole-close-policy','*');return}
+    if(history.length>1){history.back();return}
+    try{window.close()}catch(e){}
+    setTimeout(function(){location.href='index.html'},150)});
+  addEventListener('keydown',function(e){if(e.key==='Escape'){if(inApp&&window.parent!==window)window.parent.postMessage('luciole-close-policy','*');}});
+})();
+</script>
+<main>
+<h1>Luci<i>o</i>le</h1>
+<p class="meta">Politique de confidentialité · en vigueur depuis le 14 janvier 2027</p>
+
+<div class="short">
+<strong>L'essentiel</strong>
+<ul>
+<li>Luciole ne demande ni compte, ni nom, ni adresse e-mail.</li>
+<li>Vos scores, votre pollen, vos gemmes et vos objets restent sur votre téléphone.</li>
+<li>Le jeu affiche des publicités de Google AdMob. Elles ne sont personnalisées que si vous l'acceptez, et vous pouvez changer d'avis à tout moment.</li>
+<li>Les achats passent par l'App Store ou Google Play. Nous ne voyons jamais vos coordonnées bancaires.</li>
+</ul>
+</div>
+
+<h2>Qui est responsable</h2>
+<p>Luciole est édité par GAMEVORA, développeur indépendant. Pour toute question sur vos données, écrivez à <a href="mailto:valentingaut74@gmail.com">valentingaut74@gmail.com</a>.</p>
+
+<h2>Ce qui reste sur votre téléphone</h2>
+<p>Le jeu enregistre dans la mémoire de l'application : vos scores et votre record, votre série de jours, votre progression dans les cadeaux de connexion et les missions du jour, votre pseudo de classement, votre pollen et vos gemmes, les objets débloqués et équipés, vos réglages de son et de musique. Ces informations ne nous sont pas envoyées. Elles disparaissent quand vous désinstallez Luciole.</p>
+
+<h2>Ce que traitent nos partenaires</h2>
+<table class="stack">
+<thead><tr><th>Service</th><th>Données</th><th>Pourquoi</th></tr></thead>
+<tbody>
+<tr><td data-l="Service"><strong>Google AdMob</strong><br>Google Ireland Limited</td><td data-l="Données">Identifiant publicitaire de l'appareil, adresse IP (et la localisation approximative qui s'en déduit), modèle et système de l'appareil, langue, interactions avec les publicités</td><td data-l="Pourquoi">Afficher les publicités, les mesurer, lutter contre la fraude. Personnaliser les publicités, seulement avec votre accord.</td></tr>
+<tr><td data-l="Service"><strong>RevenueCat</strong><br>RevenueCat, Inc. (États-Unis)</td><td data-l="Données">Un identifiant anonyme créé par l'application, l'historique de vos achats dans Luciole (produit, date, prix, reçu du store), le pays du store, le modèle et le système de l'appareil</td><td data-l="Pourquoi">Vérifier vos achats et vous les rendre après une réinstallation (bouton « Restaurer mes achats »).</td></tr>
+<tr><td data-l="Service"><strong>Apple</strong> ou <strong>Google</strong></td><td data-l="Données">Le paiement et votre compte de store</td><td data-l="Pourquoi">Encaisser les achats intégrés, selon leurs propres conditions et politiques.</td></tr>
+</tbody>
+</table>
+<p>Luciole n'accède ni à vos contacts, ni à votre position précise, ni à votre appareil photo, ni à votre micro.</p>
+<p>Pour en savoir plus : <a href="https://policies.google.com/technologies/ads?hl=fr">comment Google utilise les données publicitaires</a> et la <a href="https://www.revenuecat.com/privacy/">politique de confidentialité de RevenueCat</a>.</p>
+
+<h2>Votre accord pour la publicité</h2>
+<p>Au premier lancement, dans l'Espace économique européen et au Royaume-Uni, Luciole affiche le formulaire de consentement de Google. Sur iPhone, iOS vous demande aussi si l'application peut suivre votre activité. Si vous refusez, le jeu reste entièrement jouable avec des publicités non personnalisées.</p>
+<p><strong>Pour changer d'avis</strong> : touchez « Choix publicitaires » en bas du menu de Luciole. Sur iPhone, vous pouvez aussi passer par Réglages › Confidentialité et sécurité › Suivi. Sur Android, vous pouvez réinitialiser ou supprimer votre identifiant publicitaire dans les réglages Google de l'appareil.</p>
+<p>Les publicités que vous choisissez de regarder (seconde chance, pollen doublé) suivent les mêmes règles.</p>
+
+<h2>Sur quelles bases</h2>
+<ul>
+<li><strong>Votre consentement</strong> : publicités personnalisées et suivi sur iOS.</li>
+<li><strong>L'exécution du contrat</strong> : la vérification et la restauration de vos achats.</li>
+<li><strong>Notre intérêt légitime</strong> : afficher des publicités non personnalisées pour garder le jeu gratuit, et prévenir la fraude.</li>
+</ul>
+
+<h2>Transferts hors de l'Union européenne</h2>
+<p>Google et RevenueCat peuvent traiter des données aux États-Unis. Ils s'appuient pour cela sur les garanties prévues par le RGPD, comme le cadre de protection des données UE–États-Unis ou les clauses contractuelles types de la Commission européenne.</p>
+
+<h2>Combien de temps</h2>
+<p>Les données du jeu restent sur votre téléphone jusqu'à la désinstallation. Les données publicitaires sont conservées par Google selon ses propres règles. L'historique d'achats est conservé par RevenueCat tant qu'il sert à restaurer vos achats, et au-delà si la loi l'exige.</p>
+
+<h2>Enfants</h2>
+<p>Luciole n'est pas conçu pour les enfants de moins de 13 ans. En France, une personne de moins de 15 ans ne peut consentir seule à la publicité personnalisée : l'accord d'un parent est alors nécessaire. Les achats intégrés peuvent être bloqués avec le contrôle parental d'iOS ou de Google Play.</p>
+
+<h2>Vos droits</h2>
+<p>Vous pouvez demander l'accès à vos données, leur rectification ou leur effacement, vous opposer à leur traitement ou en demander la limitation, et retirer votre consentement à tout moment. Écrivez à <a href="mailto:valentingaut74@gmail.com">valentingaut74@gmail.com</a>. Comme Luciole ne vous demande aucune information d'identité, nous pourrons avoir besoin de précisions (par exemple la date d'un achat) pour retrouver ce qui vous concerne chez nos partenaires.</p>
+<p>Vous pouvez aussi adresser une réclamation à la CNIL : <a href="https://www.cnil.fr/fr/plaintes">www.cnil.fr/fr/plaintes</a>.</p>
+
+<h2>Modifications</h2>
+<p>Si cette politique change, la nouvelle version sera publiée sur cette page avec sa date. Pour un changement important, l'application vous le signalera.</p>
+</main>
+</body>
+</html>

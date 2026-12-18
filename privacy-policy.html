@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Luciole · Privacy policy</title>
+<link rel="icon" href="icone.png">
+<link href="fonts.css" rel="stylesheet">
+<meta name="claude:search" content="Privacy policy of the Luciole mobile game: what data stays on the phone, what the ad network and the app stores process, players' rights under the GDPR and how to withdraw consent. Plain dark text page, readable on a phone.">
+<style>
+:root{color-scheme:dark;--bg:#14091f;--ink:#f6eefc;--dim:#b9a6c9;--lime:#dcff6a;--rose:#ff7eb0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Outfit,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+main{max-width:720px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 76px) 20px calc(env(safe-area-inset-bottom) + 48px)}
+html.app main{padding-top:16px}
+#back{position:fixed;top:calc(env(safe-area-inset-top) + 14px);left:14px;z-index:5;width:44px;height:44px;border-radius:22px;border:1px solid rgba(255,255,255,.18);background:rgba(20,9,31,.75);color:var(--ink);cursor:pointer;display:grid;place-items:center;padding:0;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+#back svg{width:22px;height:22px}
+#back:focus-visible{outline:3px solid #fff;outline-offset:3px}
+html.app #back{display:none}
+h1{font:400 40px/1.08 "DM Serif Display",Georgia,serif;margin:0 0 8px}
+h1 i{color:var(--lime)}
+h2{font:400 26px/1.15 "DM Serif Display",Georgia,serif;margin:36px 0 8px}
+p,li{color:#e7dcf0}
+.meta{color:var(--dim);font-size:15px}
+.short{background:rgba(255,255,255,.05);border-left:3px solid var(--lime);border-radius:12px;padding:14px 18px;margin:24px 0}
+.short ul{margin:6px 0 0;padding-left:20px}
+a{color:var(--lime)}
+.blank{color:var(--rose);font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0}
+th,td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid rgba(255,255,255,.12)}
+th{color:var(--dim);font-weight:600}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid rgba(255,255,255,.12)}.stack td{display:block;border:0;padding:3px 0}.stack td::before{content:attr(data-l);display:block;color:var(--dim);font-size:13px}}
+</style>
+</head>
+<body>
+<button id="back" aria-label="Back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<script>
+/* In the game, the page sits under the game's own back button, so its own is hidden.
+   Opened on its own, the button goes back to the previous page, or to the game. */
+(function(){var inApp=/[?&]app=1/.test(location.search);if(inApp)document.documentElement.className='app';
+  document.getElementById('back').addEventListener('click',function(){
+    if(inApp&&window.parent!==window){window.parent.postMessage('luciole-close-policy','*');return}
+    if(history.length>1){history.back();return}
+    try{window.close()}catch(e){}
+    setTimeout(function(){location.href='index.html'},150)});
+  addEventListener('keydown',function(e){if(e.key==='Escape'){if(inApp&&window.parent!==window)window.parent.postMessage('luciole-close-policy','*');}});
+})();
+</script>
+<main>
+<h1>Luci<i>o</i>le</h1>
+<p class="meta">Privacy policy · effective January 14, 2027 · <a href="politique-de-confidentialite.html" lang="fr">Version française</a></p>
+
+<div class="short">
+<strong>In short</strong>
+<ul>
+<li>Luciole never asks for an account, a name or an email address.</li>
+<li>Your scores, pollen, gems and items stay on your phone.</li>
+<li>The game shows ads from Google AdMob. They are only personalized if you agree, and you can change your mind at any time.</li>
+<li>Purchases go through the App Store or Google Play. We never see your payment details.</li>
+</ul>
+</div>
+
+<h2>Who is responsible</h2>
+<p>Luciole is published by GAMEVORA, an independent developer. For any question about your data, write to <a href="mailto:valentingaut74@gmail.com">valentingaut74@gmail.com</a>.</p>
+
+<h2>What stays on your phone</h2>
+<p>The game saves in the app's storage: your scores and best score, your day streak, your progress in login gifts and daily missions, your leaderboard name, your pollen and gems, the items you unlocked and equipped, your sound, music and language settings. This information is never sent to us. It is deleted when you uninstall Luciole.</p>
+
+<h2>What our partners process</h2>
+<table class="stack">
+<thead><tr><th>Service</th><th>Data</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td data-l="Service"><strong>Google AdMob</strong><br>Google Ireland Limited</td><td data-l="Data">The device's advertising ID, IP address (and the approximate location derived from it), device model and operating system, language, interactions with ads</td><td data-l="Why">Show ads, measure them and fight fraud. Personalize ads, only with your consent.</td></tr>
+<tr><td data-l="Service"><strong>Google Play</strong> or <strong>Apple</strong></td><td data-l="Data">The payment, your store account and the history of your purchases in Luciole</td><td data-l="Why">Process in-app purchases and give them back after a reinstall (“Restore purchases” button), under their own terms and policies. Luciole has no server: we never receive your payment data.</td></tr>
+</tbody>
+</table>
+<p>Luciole does not access your contacts, your precise location, your camera or your microphone.</p>
+<p>Learn more: <a href="https://policies.google.com/technologies/ads?hl=en">how Google uses advertising data</a> and <a href="https://policies.google.com/privacy?hl=en">Google's privacy policy</a>.</p>
+
+<h2>Your consent to advertising</h2>
+<p>On first launch, in the European Economic Area and the United Kingdom, Luciole shows Google's consent form. On iPhone, iOS also asks whether the app may track your activity. If you decline, the game stays fully playable with non-personalized ads.</p>
+<p><strong>To change your mind</strong>: tap “Ad choices” at the bottom of Luciole's menu. On iPhone, you can also go to Settings › Privacy &amp; Security › Tracking. On Android, you can reset or delete your advertising ID in the device's Google settings.</p>
+<p>Ads you choose to watch (second chance, double pollen) follow the same rules.</p>
+
+<h2>Legal bases</h2>
+<ul>
+<li><strong>Your consent</strong>: personalized ads and tracking on iOS.</li>
+<li><strong>Performance of a contract</strong>: verifying and restoring your purchases.</li>
+<li><strong>Our legitimate interest</strong>: showing non-personalized ads to keep the game free, and preventing fraud.</li>
+</ul>
+
+<h2>Transfers outside the European Union</h2>
+<p>Google and Apple may process data in the United States. They rely on the safeguards provided by the GDPR, such as the EU–US Data Privacy Framework or the European Commission's standard contractual clauses.</p>
+
+<h2>How long</h2>
+<p>Game data stays on your phone until you uninstall. Advertising data is kept by Google under its own rules. Purchase history is kept by Google Play or Apple under their own rules.</p>
+
+<h2>Children</h2>
+<p>Luciole is not designed for children under 13. In some countries, such as France (under 15), a minor cannot consent alone to personalized advertising: a parent's consent is then required. In-app purchases can be blocked with iOS or Google Play parental controls.</p>
+
+<h2>Your rights</h2>
+<p>You can request access to your data, its correction or deletion, object to its processing or ask for it to be restricted, and withdraw your consent at any time. Write to <a href="mailto:valentingaut74@gmail.com">valentingaut74@gmail.com</a>. Since Luciole never asks for identifying information, we may need details (for example the date of a purchase) to find what concerns you at our partners.</p>
+<p>You can also file a complaint with the French data protection authority (CNIL): <a href="https://www.cnil.fr/fr/plaintes">www.cnil.fr/fr/plaintes</a>, or with the authority of your own country.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be published on this page with its date. For a significant change, the app will let you know.</p>
+</main>
+</body>
+</html>
